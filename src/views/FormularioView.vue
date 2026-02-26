@@ -35,7 +35,7 @@ const especialidades = [
   'Programación Web'
 ];
 
-const actividades = ['Voleibol', 'Fútbol', 'Basquetbol', 'Salidas Deportivas Foráneas'];
+const actividades = ['Voleibol', 'Fútbol','Salidas Deportivas'];
 
 const materiasActuales = ref([]);
 
